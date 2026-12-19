@@ -2,7 +2,7 @@
 
 Formulario de inscripcion redisenado aplicando principios de UX/UI.
 
-Pagina publicada: https://github.com/aldayrgavidia-dev/taller-ux.git
+Pagina publicada: https://aldayrgavidia-dev.github.io/taller-ux/
 
 ## Cambios aplicados
 
